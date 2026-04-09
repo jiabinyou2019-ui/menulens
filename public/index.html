@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MenuLens — AI Menu Translator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Ambient background -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grain"></div>
+  </div>
+
+  <!-- ── HEADER ── -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">
+        <svg class="logo-glyph" viewBox="0 0 36 36" fill="none">
+          <circle cx="18" cy="18" r="17" stroke="url(#lg)" stroke-width="1.2"/>
+          <path d="M18 8v4M18 24v4M8 18h4M24 18h4" stroke="url(#lg)" stroke-width="1.2" stroke-linecap="round"/>
+          <circle cx="18" cy="18" r="5" stroke="url(#lg)" stroke-width="1.2"/>
+          <defs>
+            <linearGradient id="lg" x1="4" y1="4" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#D4AF6A"/><stop offset="1" stop-color="#8B6914"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-name">MenuLens</span>
+          <span class="logo-sep">·</span>
+          <span class="logo-sub">AI Menu Translator</span>
+        </div>
+      </div>
+      <a href="#app" class="header-cta">Get started</a>
+    </div>
+  </header>
+
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <div class="hero-left">
+      <p class="eyebrow">
+        <span class="eyebrow-pip"></span>
+        Claude + DALL·E 3
+        <span class="eyebrow-pip"></span>
+      </p>
+      <h1 class="hero-title">
+        <em class="title-italic">Dine anywhere.</em>
+        <span class="title-bold">Understand<br>everything.</span>
+      </h1>
+      <p class="hero-desc">
+        Photograph any restaurant menu. Our AI reads every dish, translates it beautifully, and generates a stunning image of each plate — in seconds.
+      </p>
+      <div class="hero-actions">
+        <a href="#app" class="btn-gold">
+          Begin translating
+          <svg width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M3 7.5h9M8 4l3.5 3.5L8 11" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <span class="hero-footnote">No sign-up required</span>
+      </div>
+    </div>
+    <div class="hero-right" aria-hidden="true">
+      <div class="hero-cards">
+        <div class="hero-card hc-back">
+          <div class="hc-img hc-img-b"></div>
+          <div class="hc-lines"><div class="hcl long"></div><div class="hcl short"></div></div>
+        </div>
+        <div class="hero-card hc-mid">
+          <div class="hc-img hc-img-m"></div>
+          <div class="hc-lines"><div class="hcl long"></div><div class="hcl short"></div></div>
+        </div>
+        <div class="hero-card hc-front">
+          <div class="hc-img hc-img-f"></div>
+          <div class="hc-lines"><div class="hcl long"></div><div class="hcl short"></div></div>
+          <div class="hc-badge">
+            <svg width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M2 5l2 2 4-4" stroke="#1a1208" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Translated
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── HOW IT WORKS ── -->
+  <section class="how-section" id="how-it-works">
+    <div class="section-inner">
+      <p class="eyebrow centered"><span class="eyebrow-pip"></span>The process<span class="eyebrow-pip"></span></p>
+      <h2 class="section-title centered">Three steps to clarity</h2>
+      <div class="how-grid">
+        <div class="how-item">
+          <div class="how-num">01</div>
+          <div class="how-icon">
+            <svg width="26" height="26" viewBox="0 0 26 26" fill="none"><rect x="3" y="3" width="20" height="20" rx="3" stroke="url(#hw1)" stroke-width="1.1"/><path d="M8 13l3 3 7-6" stroke="url(#hw1)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="hw1" x1="3" y1="3" x2="23" y2="23" gradientUnits="userSpaceOnUse"><stop stop-color="#D4AF6A"/><stop offset="1" stop-color="#8B6914"/></linearGradient></defs></svg>
+          </div>
+          <h3 class="how-title">Upload</h3>
+          <p class="how-desc">Take a photo of the menu or upload a screenshot. Any quality, any angle works.</p>
+        </div>
+        <div class="how-arrow">
+          <svg width="40" height="16" viewBox="0 0 40 16" fill="none"><path d="M0 8h36M30 3l6 5-6 5" stroke="url(#arrow1)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="arrow1" x1="0" y1="8" x2="40" y2="8" gradientUnits="userSpaceOnUse"><stop stop-color="#D4AF6A" stop-opacity="0.3"/><stop offset="1" stop-color="#D4AF6A"/></linearGradient></defs></svg>
+        </div>
+        <div class="how-item">
+          <div class="how-num">02</div>
+          <div class="how-icon">
+            <svg width="26" height="26" viewBox="0 0 26 26" fill="none"><circle cx="13" cy="13" r="10" stroke="url(#hw2)" stroke-width="1.1"/><path d="M9 13h8M13 9v8" stroke="url(#hw2)" stroke-width="1.1" stroke-linecap="round"/><defs><linearGradient id="hw2" x1="3" y1="3" x2="23" y2="23" gradientUnits="userSpaceOnUse"><stop stop-color="#D4AF6A"/><stop offset="1" stop-color="#8B6914"/></linearGradient></defs></svg>
+          </div>
+          <h3 class="how-title">Choose</h3>
+          <p class="how-desc">Pick from 14 languages. Claude reads and translates with real culinary knowledge.</p>
+        </div>
+        <div class="how-arrow">
+          <svg width="40" height="16" viewBox="0 0 40 16" fill="none"><path d="M0 8h36M30 3l6 5-6 5" stroke="url(#arrow2)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="arrow2" x1="0" y1="8" x2="40" y2="8" gradientUnits="userSpaceOnUse"><stop stop-color="#D4AF6A" stop-opacity="0.3"/><stop offset="1" stop-color="#D4AF6A"/></linearGradient></defs></svg>
+        </div>
+        <div class="how-item">
+          <div class="how-num">03</div>
+          <div class="how-icon">
+            <svg width="26" height="26" viewBox="0 0 26 26" fill="none"><rect x="3" y="3" width="20" height="20" rx="3" stroke="url(#hw3)" stroke-width="1.1"/><path d="M3 18l5-5 4 4 4-5 7 6" stroke="url(#hw3)" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="hw3" x1="3" y1="3" x2="23" y2="23" gradientUnits="userSpaceOnUse"><stop stop-color="#D4AF6A"/><stop offset="1" stop-color="#8B6914"/></linearGradient></defs></svg>
+          </div>
+          <h3 class="how-title">Discover</h3>
+          <p class="how-desc">Beautiful real food photos are fetched for every dish automatically. Order with complete confidence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── APP ── -->
+  <section class="app-section" id="app">
+    <div class="section-inner">
+      <p class="eyebrow centered"><span class="eyebrow-pip"></span>Get started<span class="eyebrow-pip"></span></p>
+      <h2 class="section-title centered">Translate your menu</h2>
+
+      <!-- Error -->
+      <div class="error-bar hidden" id="errorBanner" role="alert">
+        <svg width="15" height="15" viewBox="0 0 15 15" fill="none"><circle cx="7.5" cy="7.5" r="6.5" stroke="#E07A5F" stroke-width="1"/><path d="M7.5 4.5v3.5M7.5 10.5v.5" stroke="#E07A5F" stroke-width="1.2" stroke-linecap="round"/></svg>
+        <span id="errorText"></span>
+      </div>
+
+      <!-- Two-column form -->
+      <div class="form-grid">
+
+        <!-- Left -->
+        <div class="form-left">
+          <!-- Upload -->
+          <div class="glass-card">
+            <div class="card-tag"><span class="tag-num">01</span> Upload menu photo</div>
+            <div class="upload-zone" id="uploadZone">
+              <input type="file" id="fileInput" accept="image/*" hidden />
+              <div class="upload-idle" id="uploadIdle">
+                <div class="upload-circle" onclick="document.getElementById('fileInput').click()">
+                  <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 5v13M8 10l6-6 6 6" stroke="url(#upG)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 22h18" stroke="url(#upG)" stroke-width="1.3" stroke-linecap="round"/><defs><linearGradient id="upG" x1="5" y1="5" x2="23" y2="23" gradientUnits="userSpaceOnUse"><stop stop-color="#D4AF6A"/><stop offset="1" stop-color="#8B6914"/></linearGradient></defs></svg>
+                </div>
+                <p class="upload-label">Drop your menu photo here</p>
+                <p class="upload-sub">or <button class="text-link" onclick="document.getElementById('fileInput').click()">browse files</button> · JPG, PNG, WEBP</p>
+              </div>
+              <div class="upload-preview hidden" id="uploadPreview">
+                <img id="previewImg" src="" alt="Menu preview" />
+                <button class="clear-btn" id="clearBtn" title="Remove">
+                  <svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M1.5 1.5l8 8M9.5 1.5l-8 8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Language -->
+          <div class="glass-card">
+            <div class="card-tag"><span class="tag-num">02</span> Target language</div>
+            <div class="lang-grid" id="langGrid"></div>
+          </div>
+        </div>
+
+        <!-- Right -->
+        <div class="form-right">
+          <!-- No API keys needed — handled server-side -->
+
+          <!-- Action area -->
+          <div class="action-wrap">
+            <button class="btn-translate" id="translateBtn" disabled>
+              <span class="btn-inner" id="translateLabel">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2.5 8h11M9.5 3.5L14 8l-4.5 4.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Translate Menu
+              </span>
+              <span class="btn-shimmer" aria-hidden="true"></span>
+            </button>
+
+            <div class="progress-wrap hidden" id="progressWrap">
+              <div class="progress-track">
+                <div class="progress-fill" id="progressFill"></div>
+              </div>
+              <p class="progress-label" id="progressLabel">Starting…</p>
+            </div>
+
+            <button class="btn-ghost hidden" id="resetBtn">
+              <svg width="13" height="13" viewBox="0 0 13 13" fill="none"><path d="M2 6.5A4.5 4.5 0 106.5 2H4.5M4.5 2L2 4.5M4.5 2L7 4.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Start over
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── RESULTS ── -->
+  <section class="results-section hidden" id="resultsSection">
+    <div class="section-inner">
+      <div class="results-header-row">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-pip"></span><span id="resultsEyebrow">Your translated menu</span><span class="eyebrow-pip"></span></p>
+          <h2 class="results-big-title" id="resultsTitle">Menu Items</h2>
+          <p class="results-meta" id="resultsMeta"></p>
+        </div>
+      </div>
+      <div class="dish-grid" id="dishGrid"></div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <svg width="18" height="18" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="17" stroke="url(#fg)" stroke-width="1.2"/><path d="M18 8v4M18 24v4M8 18h4M24 18h4" stroke="url(#fg)" stroke-width="1.2" stroke-linecap="round"/><circle cx="18" cy="18" r="5" stroke="url(#fg)" stroke-width="1.2"/><defs><linearGradient id="fg" x1="4" y1="4" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop stop-color="#D4AF6A"/><stop offset="1" stop-color="#6B4F0D"/></linearGradient></defs></svg>
+        MenuLens
+      </div>
+      <p class="footer-note">
+        Built with <a href="https://anthropic.com" target="_blank" rel="noopener">Claude</a> &amp;
+        <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a>.
+        Up to 10 free translations per hour.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
